@@ -21,15 +21,15 @@ Em um aglomerado de 200 vírus no tempo t = 0, qual a ordem de grandeza do núme
   4.460149 * 10<sup>45</sup> → 10<sup>46</sup>
 </details>
 
-* **04)** Qual a equação dimensional da grandeza resistência elétrica? **ML<sup>2</sup>T<sup>-3</sup>I<sup>-2</sup>**<details><summary>Cálculos</summary>
+* **04)** Qual a equação dimensional da grandeza resistência elétrica? **resposta**<details><summary>Cálculos</summary>
   >Cálculos
 </details>
 
-* **05)** Qual a equação dimensional da grandeza impulso de uma força?<details><summary>Cálculos</summary>
+* **05)** Qual a equação dimensional da grandeza impulso de uma força? **resposta**<details><summary>Cálculos</summary>
   >Cálculos
 </details>
 
-* **06)** Qual a equação dimensional da grandeza empuxo?<details><summary>Cálculos</summary>
+* **06)** Qual a equação dimensional da grandeza empuxo? **resposta**<details><summary>Cálculos</summary>
   >Cálculos
 </details>
 
@@ -78,8 +78,7 @@ motociclista B parte 3 segundos após a partida de A, determine:
   </details>
 
   * **b)** o tempo mínimo para o trem ir de uma estação a outra. **resposta**<details><summary>Cálculos</summary>
-    ><var>∆s</var> = <var>Vm</var> * <var>∆t</var> <br/>
-    <var>∆s</var> = 10 * 4 = 40<var><sub>m</sub></var>
+    >Cálculos
   </details>
 
 * **11)** Miriam, a namorada de super–homem, é empurrada do alto de edifício de 180 metros de altura e cai em queda
