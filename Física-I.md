@@ -1,5 +1,5 @@
-[◄ Voltar à página principal](https://github.com/developergon/atividade-fisica/wiki) <br/>
-[► Visualizar apenas respostas](https://github.com/developergon/atividade-fisica/wiki/Física-I-(Apenas-respostas))
+[◄ Voltar à página inicial](https://github.com/developergon/atividade-fisica/wiki "Clique aqui para voltar à página inicial") <br/>
+[► Visualizar apenas respostas](https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I-(Apenas-respostas) "Física I - Clique aqui para visualizar apenas as respostas")
 
 * **01)** Qual a ordem de grandeza, em m3, do volume de uma gota de chuva? **10<sup>9</sup><var>m<sup>3</sup></var>** <details><summary>cálculos</summary>
   1<sub><var>gota</var></sub> = 0,05<var>ml</var> <br/>
