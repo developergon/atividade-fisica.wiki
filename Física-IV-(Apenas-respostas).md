@@ -1,2 +1,2 @@
-[◄ Voltar à página principal](https://github.com/developergon/atividade-fisica/wiki) <br/>
-[►Visualizar questões e cálculos](https://github.com/developergon/atividade-fisica/wiki/Física-IV)
+[◄ Voltar à página inicial](https://github.com/developergon/atividade-fisica/wiki "Clique aqui para voltar à página inicial") <br/>
+[► Física IV - Visualizar questões e cálculos](https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-IV "Física IV - Clique aqui para visualizar as questões e os cálculos")
