@@ -69,3 +69,28 @@ motociclista B parte 3 segundos após a partida de A, determine:
     ><var>∆s</var> = <var>Vm</var> * <var>∆t</var> <br/>
     <var>∆s</var> = 10 * 4 = 40<var><sub>m</sub></var>
   </details>
+
+* **10)** A máxima aceleração ( ou desaceleração ) tolerável pelos passageiros de um trem urbano é 2,0 m/s2. Sabese que a distância entre duas estações consecutivas é 800 m. Determine:
+  * **a)** a máxima velocidade que o trem pode atingir no percurso de uma estação a outra; **40<var><sub>m/s</sub></var>**<details><summary>Cálculos</summary>
+    ><var>v<sup>2</sup></var> = <var>v<sub>0</sub><sup>2</sup></var> + 2<var>a∆s</var> <br/>
+    <var>v<sup>2</sup></var> = 2 * 2 * 400 /*Metade da distância, pois a outra metade é desacelerando*/ <br/>
+    <var>v</var> = √1600 = 40
+  </details>
+
+  * **b)** o tempo mínimo para o trem ir de uma estação a outra. **resposta**<details><summary>Cálculos</summary>
+    ><var>∆s</var> = <var>Vm</var> * <var>∆t</var> <br/>
+    <var>∆s</var> = 10 * 4 = 40<var><sub>m</sub></var>
+  </details>
+
+* **11)** Miriam, a namorada de super–homem, é empurrada do alto de edifício de 180 metros de altura e cai em queda
+livre. O super–homem chega do alto do edifício 4,0 s após o início da queda de Miriam e parte, com velocidade
+constante, para salvá-la . Qual o mínimo valor da velocidade constante que o super–homem dever desenvolver para
+alcançar a sua namorada antes que ela chegue ao solo? Considere g =10 m/s2 **resposta**<details><summary>Cálculos</summary>
+  Cálculos
+</details>
+
+* **12)** De um telhado caem gotas de chuva separadas por intervalos de tempos iguais entre si. No instante em que a
+quinta gota se desprende, a primeira toca o solo. Qual a distância que separa as duas últimas gotas consecutivas,
+neste instante, se a altura do telhado é 16 metros? Despreze a resistência do ar e adote g = 10 m/s2. **resposta**<details><summary>Cálculos</summary>
+  > **Cálculos**
+</details>
