@@ -1,12 +1,6 @@
 # Respostas dos questionários 3º ano
 **Aluno**: Enzo Gonçalves Fabião - **Turma**: B
 
-**Clique em uma das opções para visualizar as respostas**
-* [FÍSICA I](https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I "Clique para visualizar as respostas")
-* [FÍSICA II](https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-II "Clique para visualizar as respostas")
-* [FÍSICA III](https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-III "Clique para visualizar as respostas")
-* [FÍSICA IV](https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-IV "Clique para visualizar as respostas")
-
 <table>
 <thead>
   <tr>
@@ -16,20 +10,20 @@
 </thead>
 <tbody>
   <tr>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I">Física I</a></td>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I">Física I</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I" title="Física I - Clique aqui para visualizar as questões e os cálculos">Física I</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I-(Apenas-respostas)" title="Física I - Clique aqui para visualizar apenas as respostas">Física I</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-II">Física II</a></td>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I">Física II</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-II" title="Física II - Clique aqui para visualizar as questões e os cálculos">Física II</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-II-(Apenas-respostas)" title="Física II - Clique aqui para visualizar apenas as respostas">Física II</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-III">Física III</a></td>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I">Física III</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-III" title="Física III - Clique aqui para visualizar as questões e os cálculos">Física III</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-III-(Apenas-respostas)" title="Física III - Clique aqui para visualizar apenas as respostas">Física III</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-IV">Física IV</a></td>
-    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-I">Física IV</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-IV" title="Física IV - Clique aqui para visualizar as questões e os cálculos">Física IV</a></td>
+    <td><a href="https://github.com/developergon/atividade-fisica/wiki/F%C3%ADsica-IV-(Apenas-respostas)" title="Física IV - Clique aqui para visualizar apenas as respostas">Física IV</a></td>
   </tr>
 </tbody>
 </table>
