@@ -1,4 +1,3 @@
-# Respostas dos questionários 3º ano
 **Aluno**: Enzo Gonçalves Fabião - **Turma**: B
 
 <table>
