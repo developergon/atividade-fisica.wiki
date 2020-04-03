@@ -1,1 +1,2 @@
-[◄ Voltar à página principal](https://github.com/developergon/atividade-fisica/wiki)
+[◄ Voltar à página principal](https://github.com/developergon/atividade-fisica/wiki) <br/>
+[► Visualizar apenas respostas](https://github.com/developergon/atividade-fisica/wiki/Física-II-(Apenas-respostas))
